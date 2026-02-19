@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>#1 Template Basic </title>
+</head>
+<body>
+    <!-- this is comment -->
+    <p style="font-size: 30px; font-weight: 1000 ;">This is the simple template to demonstrate basic HTML structure</p>
+    <p>Welcome to the blog home page!</p>
+    <!-- Single variable -->
+     <p>Name : {{Name}}</p>
+     <p>Age : {{Age}}</p>
+     <p>Skill_1 : {{Skill.0}}</p>
+     <p>Skill : {{Skill}}</p>
+     <!-- Object Attribute -->
+     <p> User Name : {{User.name}}</p>
+     <p>User Age : {{User.age}}</p>
+     <!-- Dictionary -->
+     <p>Author : {{blog.Author.Name}}</p>
+     <h1>Blog Information</h1>
+     <h2>Blog Title : {{blog.title}}</h2>
+     <p>Blog Description : {{blog.description}}</p>
+     <p>Blog Date : {{blog.date}}</p>
+     <p>Blog Content : {{blog.Content}}</p>
+     <p>Blog Content : {{blog.Content|safe}}</p>
+     <p>Default value : {{empty_value|default:"This is default value"}}</p>
+     <p>Default value : {{empty_value|default_if_none:"No data"}}</p>
+
+</body>
+</html>
